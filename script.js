@@ -10,11 +10,4 @@
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
   }
-
-  // Works grid: newest first (reverse DOM order) — only on index
-  const grid = document.getElementById("worksGrid");
-  if (grid) {
-    const cards = Array.from(grid.querySelectorAll(":scope > .card"));
-    cards.reverse().forEach((card) => grid.appendChild(card));
-  }
 })();

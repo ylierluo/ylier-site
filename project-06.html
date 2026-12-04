@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YLIER LUO — Guvet Sophie Marceau</title>
+  <meta name="description" content="YLIER LUO — PROJECT 06" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header site-header--fixed" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Home">YLIER LUO</a>
+    <nav class="nav">
+      <a class="nav-link" href="info.html">INFO</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <article class="project">
+      <header class="project-head">
+        <h1 class="project-title">Guvet Sophie Marceau</h1>
+      </header>
+
+      <section class="project-body">
+        <div class="video">
+          <iframe
+            src="https://player.vimeo.com/video/1252670843"
+            title="PROJECT 06"
+            frameborder="0"
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="project-note">
+          <p>À la poursuite de la lumière. A campaign film for Guvet Black Gold featuring Sophie Marceau.<br />
+             Shot on 16mm, Kodak Vision3 250D.
+          </p>
+        </div>
+
+       <figure class="project-media">
+          <img src="assets/project-06-01.jpg" alt="Project 06 still 01" loading="lazy" decoding="async" />
+        </figure>
+
+       <figure class="project-media">
+          <img src="assets/project-06-02.jpg" alt="Project 06 still 02" loading="lazy" decoding="async" />
+        </figure>
+
+       <figure class="project-media">
+          <img src="assets/project-06-03.jpg" alt="Project 06 still 03" loading="lazy" decoding="async" />
+        </figure>
+
+       <figure class="project-media">
+          <img src="assets/project-06-04.jpg" alt="Project 06 still 04" loading="lazy" decoding="async" />
+        </figure>
+
+       <figure class="project-media">
+          <img src="assets/project-06-05.jpg" alt="Project 06 still 05" loading="lazy" decoding="async" />
+        </figure>
+      </section>
+
+      <footer class="project-foot">
+        <a class="back" href="index.html">BACK</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    © <span id="y-year"></span> YLIER LUO
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('y-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
