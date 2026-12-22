@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YLIER LUO — LE MILE Meow</title>
+  <meta name="description" content="Meow, a fashion film for LE MILE Magazine SS 2026. Cinematography by Ylier Luo, shot on 16mm Kodak Vision3 250D." />
+  <link rel="canonical" href="https://ylierluo.com/le-mile-meow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header site-header--fixed" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Home">YLIER LUO</a>
+    <nav class="nav">
+      <a class="nav-link" href="info.html">INFO</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <article class="project">
+      <header class="project-head">
+        <h1 class="project-title">LE MILE Meow</h1>
+      </header>
+
+      <section class="project-body">
+        <div class="video" style="--ar:342/240">
+          <iframe
+            src="https://player.vimeo.com/video/1183865875?title=0&amp;byline=0&amp;portrait=0"
+            title="LE MILE Meow"
+            frameborder="0"
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="project-note">
+          <p>Meow for LE MILE Magazine SS 2026 — Identity 40.<br />
+             Shot on 16mm, Kodak Vision3 250D.
+          </p>
+        </div>
+
+        <figure class="project-media">
+          <img src="assets/project-01-01.jpg" alt="LE MILE MEOW by Ylier Luo, still 1" loading="lazy" decoding="async" />
+        </figure>
+
+        <figure class="project-media">
+          <img src="assets/project-01-02.jpg" alt="LE MILE MEOW by Ylier Luo, still 2" loading="lazy" decoding="async" />
+        </figure>
+
+ <figure class="project-media">
+          <img src="assets/project-01-03.jpg" alt="LE MILE MEOW by Ylier Luo, still 3" loading="lazy" decoding="async" />
+        </figure>
+
+ <figure class="project-media">
+          <img src="assets/project-01-04.jpg" alt="LE MILE MEOW by Ylier Luo, still 4" loading="lazy" decoding="async" />
+        </figure>
+
+ <figure class="project-media">
+          <img src="assets/project-01-05.jpg" alt="LE MILE MEOW by Ylier Luo, still 5" loading="lazy" decoding="async" />
+        </figure>
+      </section>
+
+      <footer class="project-foot">
+        <a class="back" href="index.html">BACK</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    © <span id="y-year"></span> YLIER LUO
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('y-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

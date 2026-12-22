@@ -9,7 +9,7 @@
 }
 
 *{ box-sizing:border-box; }
-html,body{ height:100%; }
+html{ height:100%; }
 
 body{
   margin:0;
@@ -20,6 +20,10 @@ body{
   letter-spacing:0.3px;
 
   padding-top:var(--header-h);
+
+  min-height:100%;
+  display:flex;
+  flex-direction:column;
 }
 
 /* No underline anywhere */
@@ -28,9 +32,11 @@ a:hover{ text-decoration:none; }
 
 /* Layout */
 .main{
+  flex:1 0 auto;
+  width:100%;
   max-width:var(--max);
   margin:0 auto;
-  padding:88px 22px 40px;
+  padding:28px 22px 48px;
 }
 
 /* ---------- Fixed Header ---------- */
@@ -81,26 +87,42 @@ a:hover{ text-decoration:none; }
   display:grid;
   grid-template-columns:repeat(3, 1fr);
   gap:var(--gap);
-  padding-top:6px;
 }
 
 .card{ display:block; }
 
 .thumb{
   margin:0;
+  position:relative;
+  aspect-ratio:7/5;
   overflow:hidden;
   background:#f3f3f3;
 }
 
-.thumb img{
+.thumb img,
+.thumb video{
   display:block;
   width:100%;
-  height:auto;
+  height:100%;
+  object-fit:cover;
   transform:scale(1);
-  transition:transform 320ms ease;
+  transition:transform 320ms ease, opacity 320ms ease;
 }
 
-.card:hover .thumb img{
+/* Cover clip (assets/work-XX.mp4) sits over the still and fades in once it plays */
+.thumb video{
+  position:absolute;
+  inset:0;
+  opacity:0;
+  pointer-events:none;
+}
+
+.thumb.is-playing video{
+  opacity:1;
+}
+
+.card:hover .thumb img,
+.card:hover .thumb video{
   transform:scale(1.012);
 }
 
@@ -122,7 +144,7 @@ a:hover{ text-decoration:none; }
 
 /* ---------- Project ---------- */
 .project{
-  padding:0 0 40px;
+  padding:0;
 }
 
 .project-head{
@@ -147,7 +169,7 @@ a:hover{ text-decoration:none; }
 .video{
   background:#000;
   position:relative;
-  aspect-ratio:16/9;
+  aspect-ratio:var(--ar, 16/9);
   overflow:hidden;
 }
 
@@ -196,7 +218,7 @@ a:hover{ text-decoration:none; }
 /* ---------- Info ---------- */
 .info{
   max-width:720px;
-  padding:0 0 40px;
+  padding:0;
 }
 
 .info-text{
@@ -230,9 +252,10 @@ a:hover{ text-decoration:none; }
 
 /* ---------- Footer ---------- */
 .site-footer{
+  width:100%;
   padding:22px;
   max-width:var(--max);
-  margin:24px auto 0;
+  margin:0 auto;
   color:var(--muted);
   font-size:11px;
   letter-spacing:1.0px;
@@ -246,7 +269,7 @@ a:hover{ text-decoration:none; }
   :root{ --header-h:52px; --gap:20px; }
 
   .site-header{ padding:0 14px; }
-  .main{ padding:56px 14px 28px; }
+  .main{ padding:16px 14px 36px; }
 
   .grid{ grid-template-columns:1fr; }
 }
